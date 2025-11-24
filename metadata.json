@@ -1,0 +1,7 @@
+{
+  "name": "Exodiak Portfolio",
+  "description": "A high-performance 3D portfolio for Exodiak, featuring Cybersecurity aesthetics and Gemini Veo integration.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
